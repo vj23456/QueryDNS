@@ -1,5 +1,8 @@
 KoolCenter QueryDNS Changelog
 ===========================================
+2.1
+   - fix        内核版本号显示
+
 2.0
    - update     使用新界面
    - add        内核适配armv7机型
